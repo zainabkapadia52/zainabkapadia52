@@ -2,7 +2,7 @@
 
 # 👋 Hi there
 
-I’m **Zainab**, a **3rd-year Computer Science & Engineering undergrad at IIT Gandhinagar**. I’m passionate about **Systems Development** and **Computer Vision**, and I’m currently working on self-supervised learning on hyperspectral images 
+I’m **Zainab**, a **final-year Computer Science & Engineering undergrad at IIT Gandhinagar**. I’m passionate about **Systems Development** and **Computer Vision**, and I’m currently working on self-supervised learning on hyperspectral images 
 , alongside building a custom Linux window manager. In my free time, I love reading and competing in programming challenges.
 
 
