@@ -31,10 +31,10 @@ I’m **Zainab**, a **final-year Computer Science & Engineering undergrad at IIT
 
 
 
-## 💼 Past Projects
+<!-- ## 💼 Past Projects
 
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=TejasLohia21&repo=Tiny_WL&bg_color=0d1116&title_color=ce09ec&text_color=a4aacb&icon_color=007ec6)](https://github.com/TejasLohia21/Tiny_WL)
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=nikhil-405&repo=hyperbolic-graph-retrieval&bg_color=0d1116&title_color=ce09ec&text_color=a4aacb&icon_color=007ec6)](https://github.com/nikhil-405/hyperbolic-graph-retrieval) &nbsp; 
-&nbsp;
+&nbsp; -->
 
 <a href="https://www.linkedin.com/in/kapadiazainab/">Connect with me on LinkedIn</a>
